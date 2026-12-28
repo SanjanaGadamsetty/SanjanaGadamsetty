@@ -1,148 +1,28 @@
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sanjanagadamsetty"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=sanjanagadamsetty&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=sanjanagadamsetty&mode=dark&v=2026-11-11" width="100%" alt="Gadamsetty Venkata Nagalakshmi Sanjana's repositories as a metro map, one line per language" />
+</picture></a>
 
-<div align="center">
-
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:18263D,100:D8B76A&height=230&section=header&text=Sanjana%20Gadamsetty&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Developer%20%7C%20Problem%20Solver%20%7C%20Tech%20Creator&descSize=17&descAlignY=60&animation=fadeIn)
-
-### ✨ Welcome to My Developer Universe
-
-Building projects, exploring technologies, and sharing my coding journey.
-
----
-
-## 💻 Tech Stack & Tools
-
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js&theme=dark" alt="C, C++, Java, Python, JavaScript" />
-
-### Frontend Development
-
-<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" alt="HTML, CSS, React" />
-
-### Development Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" height="48" alt="Git, GitHub, VS Code" />
-&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cursor/cursor-original.svg" height="48" alt="Cursor" />
-
----
-
-<!-- BEGIN PAC-MAN ANIMATION -->
-
-## 🟡 My Contribution Arcade
-
-*Every contribution is another step in my coding journey!*
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/SanjanaGadamsetty/SanjanaGadamsetty/output/pacman-contribution-graph-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/SanjanaGadamsetty/SanjanaGadamsetty/output/pacman-contribution-graph.svg"
-  />
-  <img
-    alt="Pac-Man eating my GitHub contributions"
-    src="https://raw.githubusercontent.com/SanjanaGadamsetty/SanjanaGadamsetty/output/pacman-contribution-graph.svg"
-    width="100%"
-  />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=sanjanagadamsetty&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=sanjanagadamsetty&mode=dark&v=2026-11-11" width="100%" alt="About Gadamsetty Venkata Nagalakshmi Sanjana: B.Tech 2nd Year AI-DS Student at SJCE | Curious Mind &amp;amp; Constant Learner" />
 </picture>
 
-<!-- END PAC-MAN ANIMATION -->
+<a href="https://github.com/SanjanaGadamsetty/SanjanaGadamsetty-HP-Portfolio"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=sanjanagadamsetty&i=0&r=SanjanaGadamsetty-HP-Portfolio&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=sanjanagadamsetty&i=0&r=SanjanaGadamsetty-HP-Portfolio&mode=dark&v=2026-11-11" width="49%" alt="SanjanaGadamsetty-HP-Portfolio: " /></picture></a> <a href="https://github.com/SanjanaGadamsetty/booktracker"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=sanjanagadamsetty&i=1&r=booktracker&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=sanjanagadamsetty&i=1&r=booktracker&mode=dark&v=2026-11-11" width="49%" alt="booktracker: " /></picture></a>
+<a href="https://github.com/SanjanaGadamsetty/Secure-Document-Vault"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=sanjanagadamsetty&i=2&r=Secure-Document-Vault&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=sanjanagadamsetty&i=2&r=Secure-Document-Vault&mode=dark&v=2026-11-11" width="49%" alt="Secure-Document-Vault: A simple solution." /></picture></a> <a href="https://github.com/SanjanaGadamsetty/socratic-tutoring-system"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=sanjanagadamsetty&i=3&r=socratic-tutoring-system&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=sanjanagadamsetty&i=3&r=socratic-tutoring-system&mode=dark&v=2026-11-11" width="49%" alt="socratic-tutoring-system: " /></picture></a>
 
----
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=sanjanagadamsetty&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=sanjanagadamsetty&mode=dark&v=2026-11-11" width="100%" alt="Languages: Python, JavaScript, HTML, TypeScript, CSS, Jupyter Notebook" />
+</picture>
 
-<!-- BEGIN ACTIVITY-GRAPH -->
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=sanjanagadamsetty&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=sanjanagadamsetty&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-## 📈 My GitHub Activity Graph
+<a href="https://github.com/sanjanagadamsetty">GitHub</a>
 
-*Every contribution tells a story of growth.*
-
-<img
-  src="./activity-line-graph.svg"
-  alt="Sanjana's Navy and Gold GitHub Activity Graph"
-  width="100%"
-/>
-
-<!-- END ACTIVITY-GRAPH -->
-
----
-
-<!-- BEGIN 3D CONTRIBUTION SKYLINE -->
-
-## 🌃 My 3D Contribution Skyline
-
-*Building my developer journey, one contribution at a time.*
-
-<img
-  src="./profile-3d-contrib/profile-navy-gold.svg"
-  alt="Sanjana's Midnight Navy and Gold 3D Contribution Skyline"
-  width="100%"
-/>
-
-<!-- END 3D CONTRIBUTION SKYLINE -->
-
----
-
-<!-- BEGIN CODING ARENA -->
-
-## 🏆 The Coding Arena
-
-### Seven Platforms. One Coding Journey.
-
-*Every problem solved is another step forward.*
-
-### 🌐 Explore My Coding Profiles
-
-</div>
-
-| Platform | Focus | My Profile |
-|:---|:---|:---:|
-| 🟡 **LeetCode** | DSA & Problem Solving | [View Profile](https://leetcode.com/u/sanjana-gadamsetty/) |
-| 🟢 **GeeksforGeeks** | Data Structures & Algorithms | [View Profile](https://www.geeksforgeeks.org/profile/gvnsanjana09) |
-| 🟤 **CodeChef** | Competitive Programming | [View Profile](https://www.codechef.com/users/bit_flux_radha) |
-| 💚 **HackerRank** | Coding Challenges | [View Profile](https://www.hackerrank.com/profile/gvnsanjana_ds) |
-| 🔵 **Codeforces** | Contests & Ratings | [View Profile](https://codeforces.com/profile/gvnsanjana) |
-| ⚪ **AtCoder** | Algorithmic Contests | [View Profile](https://atcoder.jp/users/sanjanagvn) |
-| 🟣 **HackerEarth** | Programming Challenges | [View Profile](https://www.hackerearth.com/@gvnsanjana.ds) |
-
-<div align="center">
-
-### 📊 Live Coding Statistics
-
-*Tracking progress across my coding journey.*
-
-<!-- BEGIN LIVE CODING STATS -->
-
-<!-- Verified coding statistics will be added here -->
-
-<!-- END LIVE CODING STATS -->
-
-<!-- END CODING ARENA -->
-
----
-
-## 🌌 Explore My Developer Universe
-
-🎮 **Developer RPG** · 🪐 **Project Galaxy**
-
-🌤️ **Coding Weather** · 🔮 **Daily Coding Fortune**
-
-*More features coming soon.*
-
----
-
-## 🔗 Connect With Me
-
-[GitHub](https://github.com/SanjanaGadamsetty)
-&nbsp; • &nbsp;
-[Portfolio](https://portfolio.gvnsanjana.in)
-
----
-
-*Thanks for visiting my developer universe!*
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:D8B76A,50:18263D,100:101827&height=110&section=footer)
-
-</div>
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sanjanagadamsetty">GitSkins</a></sub>
